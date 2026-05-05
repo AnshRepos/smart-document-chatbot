@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (NEVER commit secrets)
+.env
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# FAISS index files (generated at runtime)
+*.faiss
+*.pkl
+faiss_index/
+
+# Uploaded documents (user data - do not commit)
+uploaded_docs/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
